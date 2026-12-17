@@ -6,9 +6,9 @@ const ctx = canvas.getContext('2d')
 const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
 const settings = {
-    density: 0.00018,   // piksel başına yıldız sayısı (ekran büyüdükçe yıldız artar)
+    density: 0.00068,   // piksel başına yıldız sayısı (ekran büyüdükçe yıldız artar)
     repelRadius: 70,   // imlecin yıldızları ittiği alanın yarıçapı
-    repelForce: 10,      // itme gücü
+    repelForce: 12,      // itme gücü
     returnSpeed: 0.04,  // yıldızın eski yerine dönme hızı
     friction: 0.3,      // hareketin yavaşlama oranı
 }
