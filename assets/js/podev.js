@@ -1,7 +1,7 @@
 // İletişim bilgileri: buraya yazdığın bilgiler sitede otomatik görünür.
 // Boş bırakılan alanların ikonları gizli kalır.
 const contact = {
-    email: 'emirylmz344@gmail.com',
+    email: 'emir@emirnetwork.com',
     linkedin: 'https://www.linkedin.com/in/emir-yilmaz-204635255/',
     instagram: 'https://www.instagram.com/emiir.js/',
 }
